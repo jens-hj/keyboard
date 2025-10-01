@@ -516,7 +516,7 @@
     "netclass_patterns": [
       {
         "netclass": "Power",
-        "pattern": "*3.3*"
+        "pattern": "*3.3*V*"
       },
       {
         "netclass": "Default",
